@@ -1,7 +1,7 @@
-sv_css_damage_scale 1
+### sv_css_damage_scale 1
 Multiplies base damage by this amount
 
-sv_css_recoil_scale 1
+### sv_css_recoil_scale 1
 Multiplies base recoil by this amount
 
 sv_css_cone_scale 1
