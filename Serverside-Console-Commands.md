@@ -1,3 +1,9 @@
+# Foreword
+
+These are all the serverside console commands that you can use for your server. Be sure to review all of them just in case you don't like any of them.
+
+***
+
 ### sv_css_damage_scale 1
 Multiplies base damage by this amount
 
@@ -89,7 +95,3 @@ http://steamcommunity.com/sharedfiles/filedetails/?id=173148505
 
 ### sv_css_enable_speedmod 1
 1 enables a counter-strike source like speed modification mod that slows the player on hit, as well as slows the player based on the weapon's slow amount.
-
-
-
-
