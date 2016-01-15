@@ -73,7 +73,22 @@ sv_css_c4_notifyplayers 1
 sv_css_c4_timelimit 0 
 Global delay in which players can plant c4. 0 disables this.
 
+***
 
+sv_css_enable_mags 1
+1 enables cosmetic magazine drops from reloading. Requires additional addon.
+http://steamcommunity.com/sharedfiles/filedetails/?id=173148505
+
+sv_css_enable_damagesounds 1
+1 enables counter-strike source pain sounds to be played on damage. 0 disables.
+
+sv_css_enable_deathsounds 0
+1 enables counter-strike source death sounds to be played on death. 0 disables.
+
+***
+
+sv_css_enable_speedmod 1
+1 enables a counter-strike source like speed modification mod that slows the player on hit, as well as slows the player based on the weapon's slow amount.
 
 
 
