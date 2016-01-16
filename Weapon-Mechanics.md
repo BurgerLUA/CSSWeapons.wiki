@@ -2,6 +2,8 @@ Weapon mechanics so you know what you're getting into.
 
 ## Cone
 
+**Cone is based on the weapon's current heat (amount of bullets fired in a quick succession), weapon multipliers (burst fire, silencer), crouching, and movement. Crouching and shooting in short bursts will give you the greatest accuracy.**
+
 Current Formula:
 
 `Cone = ( (BaseCone x BurstMultiplier x SilencedMultiplier x CrouchMultiplier x sv_css_cone_scale) + (Heat) ) + SpeedMultiplier`
@@ -43,6 +45,5 @@ x WeaponMovespeedMultiplier`
 * DamageFalloffbeing the weapon's base damage falloff
 * Distance being the distance the bullet traveled before hitting the target
 * LimbMultiplier being the limb multipliers (2 for head, 1 for torso, 0.5 for arms and legs)
-
 
 
