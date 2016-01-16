@@ -22,7 +22,7 @@ Current Formula:
 x BaseCone * BaseConeMultiplier
 x WeaponMovespeedMultiplier`
 
-BaseDamage being the weapon's base damage
-BaseShots being the weapon's base shots
-BaseCone being the weapon base cone
-BaseConeMultiplier being a inverse, causing low cones to have higher heat, and high cones to have lower heat.
+* BaseDamage being the weapon's base damage
+* BaseShots being the weapon's base shots
+* BaseCone being the weapon base cone
+* BaseConeMultiplier being a inverse, causing low cones to have higher heat, and high cones to have lower heat.
