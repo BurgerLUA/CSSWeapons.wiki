@@ -4,10 +4,10 @@ Weapon mechanics so you know what you're getting into.
 
 Current Formula:
 
-Cone = 
+`Cone = 
 ( (BaseCone x BurstMultiplier x SilencedMultiplier x CrouchMultiplier x sv_css_cone_scale)
 + (Heat) )
-+ SpeedMultiplier
++ SpeedMultiplier`
 
 BaseCone being the weapon's base cone value.
 BurstMultiplier being an average of a 0.75 multiplier when in burst fire mode.
@@ -20,9 +20,7 @@ SpeedValue being a scaled value based on the current player's speed.
 ***
 
 ## Heat 
-`
-HeatAddedPerShot = 
+`HeatAddedPerShot = 
 (Damage*Shots*0.01)
 x BaseCone * BaseConeMultiplier
-x WeaponMovespeedMultiplier
-`
+x WeaponMovespeedMultiplier`
