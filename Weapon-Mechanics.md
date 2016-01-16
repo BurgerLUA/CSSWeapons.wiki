@@ -37,7 +37,7 @@ x WeaponMovespeedMultiplier`
 
 ## Damage
 
-BaseDamage x getsmallest(1,DamageFalloff/Distance) x LimbMultiplier
+`BaseDamage x getsmallest(1,DamageFalloff/Distance) x LimbMultiplier`
 
 * BaseDamage being the weapon's base damage
 * DamageFalloffbeing the weapon's base damage falloff
