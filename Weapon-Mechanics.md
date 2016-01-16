@@ -18,7 +18,7 @@ Cone is based on the weapon's current heat (amount of bullets fired in a quick s
 
 ## Heat 
 
-Heat is added by shooting the weapon frequently in quick succession. This causes inaccuracy.
+Heat is added by shooting the weapon frequently in quick succession. This causes inaccuracy. Heat is reduced over time, and can be managed by shooting in short bursts.
 
 `HeatAddedPerShot = 
 (BaseDamage*BaseShots*0.01)
