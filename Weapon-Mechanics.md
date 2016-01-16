@@ -35,3 +35,14 @@ x WeaponMovespeedMultiplier`
 * BaseShots being the weapon's base shots
 * BaseDelay being the weapon's base delay
 
+## Damage
+
+BaseDamage x getsmallest(1,DamageFalloff/Distance) x LimbMultiplier
+
+* BaseDamage being the weapon's base damage
+* DamageFalloffbeing the weapon's base damage falloff
+* Distance being the distance the bullet traveled before hitting the target
+* LimbMultiplier being the limb multipliers (2 for head, 1 for torso, 0.5 for arms and legs)
+
+
+
