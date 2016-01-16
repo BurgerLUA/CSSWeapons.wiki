@@ -20,7 +20,7 @@ SpeedValue being a scaled value based on the current player's speed.
 ***
 
 ## Heat 
-,
+`
 HeatAddedPerShot = 
 (Damage*Shots*0.01)
 x BaseCone * BaseConeMultiplier
