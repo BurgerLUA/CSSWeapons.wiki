@@ -91,7 +91,8 @@ http://steamcommunity.com/sharedfiles/filedetails/?id=173148505
 ### sv_css_enable_deathsounds 0
 1 enables counter-strike source death sounds to be played on death. 0 disables.
 
-***
-
 ### sv_css_enable_speedmod 1
 1 enables a counter-strike source like speed modification mod that slows the player on hit, as well as slows the player based on the weapon's slow amount.
+
+### sv_css_enable_ironsights 1
+1 enables psuedo-ironsights, activated by right clicking.
